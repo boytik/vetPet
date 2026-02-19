@@ -19,7 +19,7 @@ final class ReminderNotificationScheduler {
     func requestAuthorizationIfNeeded() async -> Bool {
         let settings = await center.notificationSettings()
         switch settings.authorizationStatus {
-        case .authorized, .provisional:
+        case .authorized, .provisional, .ephemeral:
             return true
         case .denied:
             return false

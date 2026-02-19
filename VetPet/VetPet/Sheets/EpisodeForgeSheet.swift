@@ -41,7 +41,7 @@ struct EpisodeForgeSheet: View {
                     .padding(.top, 12)
                     .padding(.bottom, 32)
                 }
-                .onChange(of: isNoteFocused) { _, focused in
+                .onChange(of: isNoteFocused) { focused in
                     if focused {
                         DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
                             withAnimation { scrollProxy.scrollTo("noteField", anchor: .bottom) }

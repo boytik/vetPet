@@ -157,7 +157,7 @@ struct ChronicleView: View {
             .onAppear {
                 proxy.scrollTo(viewModel.selectedDateKey, anchor: .center)
             }
-            .onChange(of: viewModel.selectedDateKey) { _, newKey in
+            .onChange(of: viewModel.selectedDateKey) { newKey in
                 withAnimation { proxy.scrollTo(newKey, anchor: .center) }
             }
         }

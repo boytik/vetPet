@@ -129,7 +129,7 @@ struct RealmTabShell: View {
             configureTabBarAppearance()
             syncCompanionFocus()
         }
-        .onChange(of: coordinator.activeRealm) {
+        .onChange(of: coordinator.activeRealm) { _ in
             refreshActiveTab()
         }
         .sheet(item: $coordinator.activePortal) { portal in
