@@ -245,7 +245,7 @@ final class SanctumViewModel: ObservableObject {
         let v = vitality
         var lines: [String] = []
 
-        lines.append("🐾 PawVital Progress")
+        lines.append("🐾 Pet Log: True Feel Progress")
         lines.append("━━━━━━━━━━━━━━━")
         lines.append("⭐ Level \(v.currentLevel) — \(v.levelTitle)")
         lines.append("✨ \(v.totalXP) XP earned")

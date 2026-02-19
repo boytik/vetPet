@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		3E60AE752F462C2F006605BA /* VetPet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VetPet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E60AE752F462C2F006605BA /* Pet Log True Feel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Pet Log True Feel.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		3E60AE762F462C2F006605BA /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3E60AE752F462C2F006605BA /* VetPet.app */,
+				3E60AE752F462C2F006605BA /* Pet Log True Feel.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		3E60AE742F462C2F006605BA /* VetPet */ = {
+		3E60AE742F462C2F006605BA /* Pet Log True Feel */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3E60AE802F462C30006605BA /* Build configuration list for PBXNativeTarget "VetPet" */;
+			buildConfigurationList = 3E60AE802F462C30006605BA /* Build configuration list for PBXNativeTarget "Pet Log True Feel" */;
 			buildPhases = (
 				3E60AE712F462C2F006605BA /* Sources */,
 				3E60AE722F462C2F006605BA /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				3E60AE772F462C2F006605BA /* VetPet */,
 			);
-			name = VetPet;
+			name = "Pet Log True Feel";
 			packageProductDependencies = (
 			);
 			productName = VetPet;
-			productReference = 3E60AE752F462C2F006605BA /* VetPet.app */;
+			productReference = 3E60AE752F462C2F006605BA /* Pet Log True Feel.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 3E60AE702F462C2F006605BA /* Build configuration list for PBXProject "VetPet" */;
+			buildConfigurationList = 3E60AE702F462C2F006605BA /* Build configuration list for PBXProject "Pet Log True Feel" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				3E60AE742F462C2F006605BA /* VetPet */,
+				3E60AE742F462C2F006605BA /* Pet Log True Feel */,
 			);
 		};
 /* End PBXProject section */
@@ -253,6 +253,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pet Log: True Feel";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Optional: Add photos to symptom episodes to share with your vet.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This app does not track you across other apps or websites.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -289,6 +290,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pet Log: True Feel";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Optional: Add photos to symptom episodes to share with your vet.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This app does not track you across other apps or websites.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -319,7 +321,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		3E60AE702F462C2F006605BA /* Build configuration list for PBXProject "VetPet" */ = {
+		3E60AE702F462C2F006605BA /* Build configuration list for PBXProject "Pet Log True Feel" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3E60AE7E2F462C30006605BA /* Debug */,
@@ -328,7 +330,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3E60AE802F462C30006605BA /* Build configuration list for PBXNativeTarget "VetPet" */ = {
+		3E60AE802F462C30006605BA /* Build configuration list for PBXNativeTarget "Pet Log True Feel" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3E60AE812F462C30006605BA /* Debug */,

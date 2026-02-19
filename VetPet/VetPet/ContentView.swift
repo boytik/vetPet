@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  VetPet
+//  Pet Log: True Feel
 //
 //  Created by Евгений on 18.02.2026.
 //

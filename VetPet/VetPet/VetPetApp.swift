@@ -1,9 +1,9 @@
 import SwiftUI
 
-// MARK: - PawVitalApp
+// MARK: - Pet Log: True Feel
 
 @main
-struct PawVitalApp: App {
+struct PetLogTrueFeelApp: App {
 
     @StateObject private var coordinator = PathwayCoordinator()
 

@@ -122,7 +122,7 @@ struct DawnGatewayView: View {
 
     private var titleBlock: some View {
         VStack(spacing: 8) {
-            Text("PawVital")
+            Text("Pet Log: True Feel")
                 .font(AuraFont.heroTitle())
                 .foregroundColor(AuraPalette.boneWhite)
                 .offset(y: titleOffset)

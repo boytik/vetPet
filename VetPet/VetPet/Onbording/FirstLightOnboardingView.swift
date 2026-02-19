@@ -86,7 +86,7 @@ struct FirstLightOnboardingView: View {
                         }
                 }
             },
-            title: "Welcome to PawVital",
+            title: "Welcome to Pet Log: True Feel",
             subtitle: "Your companion's wellness journal.\nObserve patterns. Share with your vet.\nNo diagnoses — just clear facts.",
             highlight: "Simple. Calm. Helpful.",
             disclaimer: "This app is for observational tracking only. It does not provide medical advice, diagnosis, or treatment. Always consult a veterinarian for health concerns."
